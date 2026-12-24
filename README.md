@@ -1,6 +1,7 @@
 # js10day
 day1:
-file:///C:/Users/Sindhu/Desktop/10dayjs/day1.html
+
+
 day2:
 
 day3:
